@@ -49,12 +49,12 @@
 |---------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
 | `follower_id` | integer   | not null, indexed     |
-| `followee_id` | integer   | not null, indexed     |
+| `followed_id` | integer   | not null, indexed     |
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
-* `user_id` references `users`
 * `follower_id` references `users`
-* indexed on `[:follower_id, :user_id], unique: true`
+* `followed_id` references `users`
+* indexed on `[:follower_id, :followed_id], unique: true`
 
 
 ## `post`
