@@ -2,7 +2,9 @@
 * `/`
     * Sign in page(if signed out); Post index page(if signed in)
 * `/signup` 
-    * Sign up page for new users
+    * `SignupFormContainer`
+       * `SignupForm`
+
 * `/login` 
     * Session form 
 * `/users/:id` 
